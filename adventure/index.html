@@ -7,11 +7,33 @@
     <link rel="manifest" href="./app.webmanifest" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <meta name="theme-color" content="#cfe2ff" />
-    <style>html,body{background:linear-gradient(#cfe2ff 0%,#ead9f7 62%,#ffe3ec 100%);height:100%;margin:0;font:14px system-ui,sans-serif;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}#panel{box-sizing:border-box;background:#ffffffd9;border-radius:10px;width:210px;padding:10px;position:fixed;top:8px;bottom:8px;left:8px;overflow:auto}#panel label{margin:4px 0 0;font-size:12px;display:block}#panel input{width:100%;margin:0}#panel button{min-height:32px;margin:2px}#stats{white-space:pre;margin-top:8px;font:11px ui-monospace,monospace}</style>
-    <script type="module" crossorigin src="./assets/index-ErhbIHY6.js"></script>
+    <style>html,body{background:linear-gradient(#cfe2ff 0%,#ead9f7 62%,#ffe3ec 100%);height:100%;margin:0;font:14px system-ui,sans-serif;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}#panel{box-sizing:border-box;background:#ffffffd9;border-radius:10px;width:210px;padding:10px;position:fixed;top:8px;bottom:8px;left:8px;overflow:auto}#panel label{margin:4px 0 0;font-size:12px;display:block}#panel input{width:100%;margin:0}#panel button{min-height:32px;margin:2px}#stats{white-space:pre;margin-top:8px;font:11px ui-monospace,monospace}#loading{z-index:20000;box-sizing:border-box;color:#fff8ec;text-align:center;-webkit-user-select:none;user-select:none;background:radial-gradient(at 50% 45%,#5a3a3e,#2a1f2e 75%);place-content:center;justify-items:center;gap:18px;padding:24px;font-family:ui-rounded,SF Pro Rounded,Nunito,Varela Round,Segoe UI Rounded,system-ui,sans-serif;transition:opacity .45s ease-in-out;display:grid;position:fixed;inset:0}#loading.ld-leaving{opacity:0;pointer-events:none}.ld-title{text-shadow:0 4px #7a4a2e,0 0 22px #ffb35a88;margin:0;font-size:clamp(32px,7vw,56px);font-weight:900;line-height:1.05}.ld-friend{aspect-ratio:1;width:min(220px,52vw,34vh);position:relative}.ld-friend:before{content:"";background:radial-gradient(circle,#ffc27066,#ff9a4a22 45%,#0000 70%);border-radius:50%;animation:2.8s ease-in-out infinite ld-glow;position:absolute;inset:-22%}.ld-friend img{object-fit:contain;width:100%;height:100%;animation:2.8s ease-in-out infinite ld-float;display:block;position:relative}.ld-star{width:var(--size);height:var(--size);left:var(--x);top:var(--y);fill:#ffe08a;opacity:.2;animation:ld-twinkle 2.2s ease-in-out var(--wait) infinite;position:absolute}.ld-bar{background:#fffaf2;border:4px solid #3b3355;border-radius:999px;width:min(300px,70vw);height:22px;overflow:hidden;box-shadow:0 5px #0003}.ld-fill{background:linear-gradient(#ffe08a 0 40%,#ffc63d 40%);border-radius:999px;height:100%;transition:transform .5s ease-out;animation:9s cubic-bezier(.15,.6,.4,1) forwards ld-creep;transform:translate(-96%)}.ld-line{min-height:1.3em;margin:0;font-size:clamp(17px,3.6vw,22px);font-weight:800}.ld-retry{color:#3b3355;cursor:pointer;background:#ffc63d;border:0;border-radius:999px;min-height:56px;padding:0 30px;font-family:inherit;font-size:20px;font-weight:900;display:none;box-shadow:0 5px #0003}#loading.ld-failed .ld-bar{display:none}#loading.ld-failed .ld-retry{display:block}@keyframes ld-float{50%{transform:translateY(-7px)}}@keyframes ld-glow{50%{opacity:.75;transform:scale(1.07)}}@keyframes ld-twinkle{50%{opacity:1;transform:scale(1.25)rotate(20deg)}}@keyframes ld-creep{to{transform:translate(-70%)}}@media (prefers-reduced-motion:reduce){.ld-friend:before,.ld-friend img,.ld-star{animation:none}}</style>
+    <script type="module" crossorigin src="./assets/index-CVTn6DlJ.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-vOJemrjw.css">
   </head>
   <body>
+    <div id="loading" role="status">
+      <h1 class="ld-title">Little Adventurers</h1>
+      <div class="ld-friend">
+        <svg class="ld-star" viewBox="0 0 24 24" style="--x:-8%;--y:8%;--size:26px;--wait:0s" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12C7 11 11 7 12 0z"/></svg>
+        <svg class="ld-star" viewBox="0 0 24 24" style="--x:94%;--y:20%;--size:18px;--wait:0.7s" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12C7 11 11 7 12 0z"/></svg>
+        <svg class="ld-star" viewBox="0 0 24 24" style="--x:-2%;--y:72%;--size:14px;--wait:1.3s" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12C7 11 11 7 12 0z"/></svg>
+        <svg class="ld-star" viewBox="0 0 24 24" style="--x:86%;--y:78%;--size:22px;--wait:0.35s" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12C7 11 11 7 12 0z"/></svg>
+        <img src="./assets/images/companions/hedgehog/hedgehog_character_sheet_0000_hedgehog_happy.png" alt="" width="248" height="248" />
+      </div>
+      <div class="ld-bar" aria-hidden="true"><div class="ld-fill"></div></div>
+      <p class="ld-line">Opening the storybook…</p>
+      <button class="ld-retry" type="button" onclick="location.reload()">Try again</button>
+    </div>
+    <script>
+      // If the game can't arrive (a lost connection, say), the loading screen says so and offers another go.
+      addEventListener("error", (event) => {
+        const screen = document.getElementById("loading");
+        if (!screen || (event.target !== window && event.target.tagName !== "SCRIPT")) return;
+        screen.classList.add("ld-failed");
+        screen.querySelector(".ld-line").textContent = "Oh no, the story got lost on the way.";
+      }, true);
+    </script>
     <div id="panel"></div>
   </body>
 </html>
